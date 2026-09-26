@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Dominic Oliviano 👋
+### AI Security Engineer | LLM Automation Specialist | Cloud Security
 
-<!--
-**dominicoliviano1/dominicoliviano1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I specialize in bridging Artificial Intelligence and Defensive Cybersecurity, building autonomous security agents, local LLM pipelines, and threat automation workflows.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📬 Connect with Me
+- **LinkedIn:** [linkedin.com/in/dominic-oliviano-aa98bb3a1](https://linkedin.com/in/dominic-oliviano-aa98bb3a1)
+- **Email:** dominicoliviano1@gmail.com
+
+---
+
+### 🛠 Tech Stack & Core Competencies
+- **AI & ML Security:** Local LLM Fine-Tuning (QLoRA, Ollama), AI Security Agents, Prompt Injection Defense
+- **Defensive Engineering:** MITRE ATT&CK Mapping, YARA/Sigma Generation, Threat Detection
+- **Cloud & DevOps:** AWS Cloud Security (CSPM), Docker, Linux CLI, Python, Git/GitHub Actions
+- **Blockchain Security:** Smart Contract Auditing (Solidity AST analysis, Reentrancy detection)
+
+---
+
+### 🛡 Featured Projects
+*(Coming Soon — Currently building an autonomous AI Subnet defense bot!)*
