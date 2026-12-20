@@ -1,23 +1,16 @@
-# Hi, I'm Dominic Oliviano 👋
-### AI Security Engineer | LLM Automation Specialist | Cloud Security
+# Hi, I'm Dominic
 
-I specialize in bridging Artificial Intelligence and Defensive Cybersecurity, building autonomous security agents, local LLM pipelines, and threat automation workflows.
+BSIT student at STI College Global City, aspiring cloud and AI security engineer.
 
----
+## What I'm building
+- **[AI Leak Guard](https://github.com/dominicoliviano1/ai-leak-guard)**: a Chrome extension that warns before you paste secrets or personal data into AI chatbots, with one-click redaction. Runs fully in the browser.
+- **Autonomous AI Cyber Defense Agent** (in progress): a Python agent that uses a local LLM (Ollama) to drive nmap and iptables, with input validation and safety checks.
 
-### 📬 Connect with Me
-- **LinkedIn:** [linkedin.com/in/dominic-oliviano-aa98bb3a1](https://linkedin.com/in/dominic-oliviano-aa98bb3a1)
-- **Email:** dominicoliviano1@gmail.com
+## Tools I use
+Python · JavaScript · Node.js · MySQL · Linux · nmap · iptables · Ollama · Git
 
----
+## Learning
+AWS cloud security (six AWS trainings completed) · Ethical Hacking Essentials
 
-### 🛠 Tech Stack & Core Competencies
-- **AI & ML Security:** Local LLM Fine-Tuning (QLoRA, Ollama), AI Security Agents, Prompt Injection Defense
-- **Defensive Engineering:** MITRE ATT&CK Mapping, YARA/Sigma Generation, Threat Detection
-- **Cloud & DevOps:** AWS Cloud Security (CSPM), Docker, Linux CLI, Python, Git/GitHub Actions
-- **Blockchain Security:** Smart Contract Auditing (Solidity AST analysis, Reentrancy detection)
-
----
-
-### 🛡 Featured Projects
-*(Coming Soon — Currently building an autonomous AI Subnet defense bot!)*
+## Contact
+[LinkedIn](https://www.linkedin.com/in/dominic-oliviano-aa98bb3a1) · dominicoliviano1@gmail.com
